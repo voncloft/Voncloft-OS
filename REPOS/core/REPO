@@ -598,8 +598,8 @@ f:a5f42498c45f0b36d59db1d0a9f6cfc4:brotli/CHANGELOG
 f:15ed81c946121b6d04f54f1d9884baea:brotli/spkgbuild
 f:c9695ad50deb49c92aa332e830ccb83f:startup-notification/spkgbuild
 f:45cd179621565f30da2b491786255862:i3blocks/spkgbuild
-f:e06f4d6fa21a8019c75da00de74cd590:udisks2/CHANGELOG
-f:e6ab7f1a5ef1c1d6da9722c007498bbd:udisks2/spkgbuild
+f:e8075ccc3ae5ecf9b42f77fd8e49f402:udisks2/CHANGELOG
+f:d29dcc46be3b1cf2babe142ddb15a3dc:udisks2/spkgbuild
 f:e449c9a15951f6da9b3cb3dc8dcd0557:valgrind/CHANGELOG
 f:ff20332ebda972f0440a87b78ee28fd3:valgrind/spkgbuild
 f:05f978bd126e13c737d40513d7d853e5:gptfdisk/CHANGELOG
@@ -612,9 +612,9 @@ f:20dd912fbad050c8908f296e525f9ac6:cups/cupsd.conf
 f:846e319605661446ed6ccd5475ec7910:cups/spkgbuild
 f:7ff084677614b02915fa8e05e8817cfe:cups/run
 f:497e7e86cc109a7378489c4482bf4292:dbus/post-install.sh
-f:228313dd85edd07d13f14b831d7339f6:dbus/CHANGELOG
+f:12e89a55d699e4a789a34d269e787520:dbus/CHANGELOG
 f:4276b51c9c9d5355149c8de5ee5fa2be:dbus/pre-install.sh
-f:23254b3fa142f3b067592e6a841e9c78:dbus/spkgbuild
+f:77bb06d824e232eafcb3ae0e8b6d4c7e:dbus/spkgbuild
 f:e175f505d166b93b00fa8673d781e90e:readline/CHANGELOG
 f:5ea06ff4af66f12f281b1d1c4115ed64:readline/spkgbuild
 f:67d1467b02d4226b287071e68bea9a19:cpio/CHANGELOG
@@ -638,8 +638,8 @@ f:9df734d8a4772a6c6354ab4374af4a49:gnustep-make/CHANGELOG
 f:df99024f919d4cf0e5e7a9b2b0840509:gnustep-make/spkgbuild
 f:9347bd50fd10e00ca0d122d35a95fdee:spectrwm/baraction.sh
 f:dcf82d1b1d7b8afef542220702bd3e47:spectrwm/spkgbuild
-f:41fa799c49c4a8bea37c4e9a33b81787:gawk/CHANGELOG
-f:89c0bfda1305001ab8972d8216e1641d:gawk/spkgbuild
+f:0780804a6707dcefb66647e7bb0b7eee:gawk/CHANGELOG
+f:d1f3a26999bda4f87ea2c0d531bc1882:gawk/spkgbuild
 f:476e61784a7e7ccf9c23544fb5e30749:gcr/spkgbuild
 f:93047a84d5fe29b17e58f0fde2a82dba:mps-youtube/CHANGELOG
 f:c568dba9c963f8293092dfbbe37f74e4:mps-youtube/spkgbuild
@@ -873,8 +873,8 @@ f:1f4a1ab1e40a399daadd60f056a728d7:efibootmgr/efivar.patch
 f:9e7254403ce579eb0f93988680a84b99:efibootmgr/spkgbuild
 f:d3354e107339b6d99a62193a49bfdaf1:conky/CHANGELOG
 f:84f64f81d3959bd6591e387b4b06c5c5:conky/spkgbuild
-f:199ffff2df922e33f281bebb5d2e46fa:flex/CHANGELOG
-f:f6f0c61ab24f397b84df5cfe87e5ecb7:flex/spkgbuild
+f:e40cba4ae7489f7eabcc6b4731c9e0fe:flex/CHANGELOG
+f:86fc6abecaa65d774b057e58d9d60f2f:flex/spkgbuild
 f:62c7ebf30b05c7fb2578ef6d41e41708:ssh-askpass/spkgbuild
 f:7a75800196d32009ddfd644699a10287:blueman/CHANGELOG
 f:ac6aca68ea1384f0ec4071a503e3ab40:blueman/spkgbuild
@@ -931,8 +931,8 @@ f:c4da2ec1e80552fdf9232a21f0878e44:vsv/spkgbuild
 f:371b04400afc06bc4df62338bf55a897:rapidjson/spkgbuild
 f:f733a9ad1791a4420b3c9ae0895837ea:openjpeg2/CHANGELOG
 f:2a8bd29519326d86548a725653f00975:openjpeg2/spkgbuild
-f:16b3def5c1354f8cdf8b8fe35533c017:webkitgtk/CHANGELOG
-f:6518e923e75e7e772fdda06d873a3b17:webkitgtk/spkgbuild
+f:bcfde1a176a64cb09b00022f1612063a:webkitgtk/CHANGELOG
+f:26db4e7c497324a2629d48a79ad161fd:webkitgtk/spkgbuild
 f:9b2b1b68e1751587a3a8ac81cf70a11f:openjpeg/CHANGELOG
 f:a08812e0681a7af09a1cc2119dcf58a8:openjpeg/spkgbuild
 f:5dfd8a401293b8d388a09cca97c1c5bc:pugixml/CHANGELOG
@@ -1303,8 +1303,8 @@ f:774b8c2383c3097a85369441a4af0b75:jfsutils/sysmacros.patch
 f:de730c4268c141534b2050c942ea1177:jfsutils/spkgbuild
 f:f0c815149648468c1d51aa6b538c7e52:p7zip/spkgbuild
 f:0775823d8fe2187d756917576e08a71b:arc-gtk-theme/spkgbuild
-f:f2bb16c9af3dcc9c670c0f73055d0d07:cabextract/CHANGELOG
-f:c5568671417c628138a3c1e26452f983:cabextract/spkgbuild
+f:d5fd5fb034a91e0c28105b57f7cff0bf:cabextract/CHANGELOG
+f:4034db4379f7f52b0b7b82773b8faf5a:cabextract/spkgbuild
 f:1952f0ffe9cc4c8e53be4e37f0f2a7ab:flac/CHANGELOG
 f:b0ab155d1ec7bc67372f1f4236ad5955:flac/spkgbuild
 f:1fdd2d6a322cac28a0f634ccd7a61d49:dkms/buildmodules-template.sh
@@ -1316,8 +1316,8 @@ f:ed5917cd36e835192ea5a2ca8274ccbc:ethtool/CHANGELOG
 f:775d05954cb7952b5d72ba60032a7b54:ethtool/spkgbuild
 f:a3b27534933eeeabeaf7ddcab763c725:nbwmon/spkgbuild
 f:c0332b48914c5e38332b7e81bc126ae5:java-headless/spkgbuild
-f:b30762e3a2688932dd4343f71b550280:p11-kit/CHANGELOG
-f:e6d91f972897ed21054fc9652947b831:p11-kit/spkgbuild
+f:466d1846d9aa47d019ce1735e00cc832:p11-kit/CHANGELOG
+f:ac0b58bb3bf13e0624b9ae5daeb84d4c:p11-kit/spkgbuild
 f:4949cdcbd201897be991f9111125aceb:rfkill/CHANGELOG
 f:a3efb63365006e58d4274024b99ed577:rfkill/spkgbuild
 f:f539b28d5b2be52422fe89ff31992bb6:atomicparsley/CHANGELOG
@@ -1325,9 +1325,9 @@ f:7ea1b025f298fdd615c8d50329f804e8:atomicparsley/spkgbuild
 f:31f63820e56357cd9fd659e617c04f21:dash/post-install.sh
 f:188c8737e37e9b969a915666ceaccbf1:dash/CHANGELOG
 f:2b5de692b4252bebda4ce54c1cd8af1f:dash/spkgbuild
-f:efc737113f07db48ef8f7e831fa1d21b:sysstat/CHANGELOG
+f:01ae9642dd6a089b173c16988675b206:sysstat/CHANGELOG
 f:f724be045624c778c77b0ced3ad39afc:sysstat/lib64-fix.patch
-f:7cd5c7b1a92a2615e9359b391e110fa6:sysstat/spkgbuild
+f:234babf4c1235bbdcc6d38e9da34c543:sysstat/spkgbuild
 f:11d060e6c509938198594f0c3ec038ab:irssi/CHANGELOG
 f:41dc2720faf4a1c40532348271576112:irssi/spkgbuild
 f:5839075cae19030b5de27c8b23f6249b:reaver/spkgbuild
@@ -1439,5 +1439,5 @@ f:c346e64cb9b6c34f3e79e7adc0a9de74:frei0r-plugins/CHANGELOG
 f:7b5fb56ef32315bc55a133c3bc63cb48:frei0r-plugins/spkgbuild
 f:b5070b72da9894aaa75316b143facf88:xbindkeys/spkgbuild
 f:e5a7ead22210f9c37b2a65822d37d780:lynx/spkgbuild
-f:a6e359066909df89248eff3ff48e32f8:hugo/CHANGELOG
-f:6e6d2dca667f939fdc4071b1593115ac:hugo/spkgbuild
+f:b1cb0def514ddd5df7b32588307fa7c4:hugo/CHANGELOG
+f:b4f5ef7b055fdc2f7fdd3eff6e45ac21:hugo/spkgbuild

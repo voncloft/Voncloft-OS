@@ -3,7 +3,7 @@
 # depends : python-sphinx
 
 name=python-uproot
-version=4.1.2
+version=5.7.7
 release=2
 
 source="https://github.com/scikit-hep/uproot/archive/refs/tags/$version.tar.gz"
