@@ -340,3 +340,5 @@ sed -i -e "s/version=7.20.0/version=7.20.1/g" python/python-qiniu/spkgbuild
 changelog "python/python-qiniu/spkgbuild" "Upgraded from version 7.20.0 to version 7.20.1"
 sed -i -e "s/version=1.15.2/version=1.16.0/g" python/python-rope/spkgbuild
 changelog "python/python-rope/spkgbuild" "Upgraded from version 1.15.2 to version 1.16.0"
+sed -i -e "s/version=1.43.5.11079/version=1.43.6.11212/g" server/plex-media-server/spkgbuild
+changelog "server/plex-media-server/spkgbuild" "Upgraded from version 1.43.5.11079 to version 1.43.6.11212"
