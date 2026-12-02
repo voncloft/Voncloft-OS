@@ -2,7 +2,7 @@
 # depends	: m4 bash
 
 name=flex
-version=2.7.1
+version=2.7.15
 release=1
 source="https://github.com/westes/flex/releases/download/v$version/$name-$version.tar.gz"
 
