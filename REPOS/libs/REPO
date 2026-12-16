@@ -416,8 +416,8 @@ f:04ea46ad42b984d21ea4f3d2024486a3:imlib2/spkgbuild
 f:b94e2227a6816b2ca36cea0f8ebe5e4f:libxext/spkgbuild
 f:16f364b1e43f2ffde683024b029a00cc:libxvmc/spkgbuild
 f:d125ac121aff96741e5c7f96019415ff:libcdio/spkgbuild
-f:880b18338bfc66dc880c0b7b40687162:libmpdclient/CHANGELOG
-f:038139816fb2dba4d450bd81e0ad6a64:libmpdclient/spkgbuild
+f:f7e8cffbf329ea5c17732d5dfaf7d7de:libmpdclient/CHANGELOG
+f:d2245f82e19ad5a415641b7d97b34edf:libmpdclient/spkgbuild
 f:2e7999403d2db0ca8279cfcbeb589615:sqlite/CHANGELOG
 f:6edd51a5975a3a6edc90c2a1dcfb2f01:sqlite/spkgbuild
 f:980dae759970bc666aacc3af31e7fa77:libxmu/spkgbuild
@@ -456,8 +456,8 @@ f:860473d01ed41240349a65595c70378b:xapian-core/spkgbuild
 f:4c6f9b74b72d3561b8ce8b37e1ce269d:libxaw3dxft/spkgbuild
 f:fcd6515962b376624de7136f7e2260ad:liblastfm-qt5/CHANGELOG
 f:446dffe884ea47190dd2176d9419a379:liblastfm-qt5/spkgbuild
-f:0dac7952b2aef42626c5b93f92ba9737:libical/CHANGELOG
-f:5b7f63efde75c278176edb66c9ee5f82:libical/spkgbuild
+f:07c0df412fddf01899d052b0c0ed894d:libical/CHANGELOG
+f:65e53080a5e27ef842cbd04a45c1fe7d:libical/spkgbuild
 f:59d2dbae6220cc91b11d15852fc7f83f:libarchive/CHANGELOG
 f:941ab4a53f78c8715563ef15f6fa3897:libarchive/spkgbuild
 f:e89d1b5e9cf6d4c6b34c5c81a1d36d93:libpeas/spkgbuild
@@ -577,8 +577,8 @@ f:fcc49f7aa76edc30e0c38e8878c5d72f:libpciaccess/spkgbuild
 f:20a8c3e4e13d4585d647363e1af42673:libxpresent/spkgbuild
 f:4ce1bf51879a679b55be831f31bf3a2f:libunique/libunique-upstream_fixes.patch
 f:3e7f83c19607106e030819a0fb34f8cb:libunique/spkgbuild
-f:0d2ff0725bc7c8d46abfc1d6a74e0abb:xapp/CHANGELOG
-f:b7b3b30cecec75d964dcdc87facfe54c:xapp/spkgbuild
+f:ea4c68c76bf596cef9cc306dc7207d91:xapp/CHANGELOG
+f:fa60bd31429a7143831a4932b3904882:xapp/spkgbuild
 f:2fce4d995d85e1e020901f84522f56b5:libconfig/CHANGELOG
 f:f8bad71e06940b11d43048f91e55cc2d:libconfig/spkgbuild
 f:104c25389156c85f0d9ca9df802b5c62:hdf5/spkgbuild
@@ -610,8 +610,8 @@ f:703b5cc5c8aba0452f28046f739b74e1:libdmtx/spkgbuild
 f:2d0ad3bb49e0a16e0841d2fcf3528121:libaio/CHANGELOG
 f:d927fc2d516fd138efc10f0b49fe5089:libaio/spkgbuild
 f:4eec6ebad5490020e3d60d6abd80e954:libmatemixer/spkgbuild
-f:b040c0a126bacb1ed906eddfd0ffd45e:libksba/CHANGELOG
-f:feb2da05c5a2f379c8b23973cc7d899b:libksba/spkgbuild
+f:70d0383cbc42454ac23ad87ec9fc6b83:libksba/CHANGELOG
+f:952ba96f3e76ad4ea9a9cb342e6ae419:libksba/spkgbuild
 f:eaf7228847ff2d2c172f9284cc5596f4:libx11/spkgbuild
 f:c2398e3a59666fe02a8b71799b4f1d60:libmicrohttpd/CHANGELOG
 f:123d5155091759bc97eaac358e6379fd:libmicrohttpd/spkgbuild
@@ -667,8 +667,8 @@ f:bddc3642d31c3d20766bb133637b3da8:libidn2/spkgbuild
 f:051a6e7add098c4c89f107189f64b1f6:lirc/CHANGELOG
 f:d80cd25aa263531f098d0b90bde08056:lirc/lirc-0.10-build-fix.patch
 f:4fd0cc3324e9e62e50dec34822f3fa57:lirc/spkgbuild
-f:136b457acc49d12b261b45f8b24d2add:poppler/CHANGELOG
-f:3fd01daf9a3f19c01c36a8760888b1b1:poppler/spkgbuild
+f:930fe20f5a0cc217854d35dafd5a8611:poppler/CHANGELOG
+f:0dba51ac77bf7e3f994662ea18333fbe:poppler/spkgbuild
 f:124f90691b94971fb85f74b8c9283566:libffi/CHANGELOG
 f:c3aae9aa68c71eafeb1719596338cdb7:libffi/spkgbuild
 f:2389553634dfa836d5167e18daf20b4e:c-ares/CHANGELOG
@@ -716,8 +716,8 @@ f:3965a59dbebb04051391e83daa216932:libcurl-compat/spkgbuild
 f:6ef24e176b7a40bcbbe87f8c4a85e161:expat/CHANGELOG
 f:2e047a1e4ab6468f25dc61a636da7586:expat/spkgbuild
 f:bc61156b5ee14a4837d07584911eb457:libatasmart/spkgbuild
-f:c8c6ba1a4ca50ded1972240c75c585ed:libgcrypt/CHANGELOG
-f:6dfca27839770a5d05f9c1f9c07471db:libgcrypt/spkgbuild
+f:99f0dc20176d9aadef059a925a11a6f7:libgcrypt/CHANGELOG
+f:f0b8e37bb1db9207f273a2b3a21c525a:libgcrypt/spkgbuild
 f:a4a2e959971130d7629949777429d11c:gsl/CHANGELOG
 f:5c1bb75a91d85c2c3b2ef66764bbe469:gsl/spkgbuild
 f:5e9d329a280522ab64d5a0365987ac06:libatomic_ops/CHANGELOG
