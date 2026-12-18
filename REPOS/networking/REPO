@@ -87,10 +87,10 @@ f:d4e960361500c6a2e446e95aa28fe643:you-get/CHANGELOG
 f:8888501d8da81ff70d3f896b01788279:you-get/spkgbuild
 f:cd9b62908a6be2bd13619dcda7edcdd4:bind/named.conf
 f:78eda3f14608136647796bfb82dd7402:bind/post-install.sh
-f:1373be1bcb021e2034b627ecfb361157:bind/CHANGELOG
+f:2b45613de9bb9dfc37c61490479fa7ad:bind/CHANGELOG
 f:e868838f27ab81c82dcb63b06155bbb1:bind/127.0.0
 f:41aaa5553bceb2f69c18afa43d38ed45:bind/override
-f:1aa7d5950aaec60e6ef3d7cd7341af2b:bind/spkgbuild
+f:ff685863e9fe33ef2167ec70741e8c0c:bind/spkgbuild
 f:3a7bdc9221be6f91b1b96ba0fe382667:bind/root.hints
 f:9da2194edd2f85c0b83b0c3f4427e89b:iptables-client/rc.iptables
 f:e73bda3719b3e01b05b87431b4f1117f:iptables-client/spkgbuild
@@ -146,10 +146,10 @@ f:6d4f130ffb0b4840eb6b8d890e2be7c0:wpa_supplicant/run
 f:18a3944d00db9812571a6740eab5533d:nmap/CHANGELOG
 f:b05ef6321275c531ca6074bb082e23f3:nmap/ssl.patch
 f:a7febca99bf4329e015b181875faf742:nmap/spkgbuild
-f:67dc59ff10ebab97c6cb5a3f838692e5:wireshark/CHANGELOG
+f:e0f41ef4f1a6f23bc455796536afdc8d:wireshark/CHANGELOG
 f:6736b07aea5c8a1239a964908036ff95:wireshark/pre-install.sh
 f:2244eff70c4482ce925cb94a0a568212:wireshark/override
-f:d8d34bd83974c00308b44a0165094325:wireshark/spkgbuild
+f:6e7fde7966e1a83bd5404b03fd8ddca6:wireshark/spkgbuild
 f:ac1bea05f68535dec95f280ac79a8d53:tigervnc/remove-selinux.patch
 f:377b87f8121c945c497d1eb67dc88628:tigervnc/CHANGELOG
 f:8778a8a714cdd3072918cd3c0380ed5e:tigervnc/Xsession
